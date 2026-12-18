@@ -1,0 +1,93 @@
+# ============================================================
+#  Réglages de l'éditeur en ligne (page /admin)
+#  Une seule ligne à changer après la mise en ligne : "repo".
+# ============================================================
+
+backend:
+  name: github
+  # À REMPLACER par votre dépôt GitHub, au format proprietaire/nom-du-depot
+  repo: VOTRE-COMPTE/news-pays
+  branch: main
+  # Connexion par jeton personnel : aucun serveur d'authentification à installer.
+  auth_methods:
+    - token
+
+# Où sont rangées les images envoyées depuis l'éditeur
+media_folder: /public/images
+public_folder: /images
+
+# Langue de l'interface de l'éditeur
+locale: fr
+
+collections:
+  - name: fr
+    label: Articles (français)
+    label_singular: Article
+    folder: content/fr
+    create: true
+    extension: md
+    format: frontmatter
+    fields:
+      - { name: title, label: Titre, widget: string }
+      - { name: date, label: Date de publication, widget: datetime, format: YYYY-MM-DD, date_format: DD/MM/YYYY, time_format: false }
+      - name: category
+        label: Rubrique
+        widget: select
+        options:
+          - { label: Politique, value: politique }
+          - { label: Économie, value: economie }
+          - { label: Société, value: societe }
+          - { label: Culture, value: culture }
+      - { name: excerpt, label: Résumé (affiché sous le titre et dans Google), widget: text, required: false }
+      - { name: image, label: Image principale, widget: image, required: false }
+      - { name: imageAlt, label: Description de l'image, widget: string, required: false }
+      - { name: author, label: Auteur, widget: string, default: La rédaction, required: false }
+      - { name: body, label: Texte de l'article, widget: markdown }
+
+  - name: en
+    label: Articles (English)
+    label_singular: Article
+    folder: content/en
+    create: true
+    extension: md
+    format: frontmatter
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Publication date, widget: datetime, format: YYYY-MM-DD, date_format: DD/MM/YYYY, time_format: false }
+      - name: category
+        label: Section
+        widget: select
+        options:
+          - { label: Politics, value: politique }
+          - { label: Economy, value: economie }
+          - { label: Society, value: societe }
+          - { label: Culture, value: culture }
+      - { name: excerpt, label: Summary, widget: text, required: false }
+      - { name: image, label: Main image, widget: image, required: false }
+      - { name: imageAlt, label: Image description, widget: string, required: false }
+      - { name: author, label: Author, widget: string, default: The newsroom, required: false }
+      - { name: body, label: Article text, widget: markdown }
+
+  - name: es
+    label: Artículos (español)
+    label_singular: Artículo
+    folder: content/es
+    create: true
+    extension: md
+    format: frontmatter
+    fields:
+      - { name: title, label: Título, widget: string }
+      - { name: date, label: Fecha de publicación, widget: datetime, format: YYYY-MM-DD, date_format: DD/MM/YYYY, time_format: false }
+      - name: category
+        label: Sección
+        widget: select
+        options:
+          - { label: Política, value: politique }
+          - { label: Economía, value: economie }
+          - { label: Sociedad, value: societe }
+          - { label: Cultura, value: culture }
+      - { name: excerpt, label: Resumen, widget: text, required: false }
+      - { name: image, label: Imagen principal, widget: image, required: false }
+      - { name: imageAlt, label: Descripción de la imagen, widget: string, required: false }
+      - { name: author, label: Autor, widget: string, default: La redacción, required: false }
+      - { name: body, label: Texto del artículo, widget: markdown }
