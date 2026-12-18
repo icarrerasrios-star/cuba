@@ -38,6 +38,11 @@ La contrepartie : les articles ne sont pas « en direct ». Entre le moment où 
 cliquez sur Publier et celui où le texte est visible, il s'écoule **une à deux
 minutes**, le temps que le site soit refabriqué.
 
+> **Vous publiez sous le couvert de l'anonymat ?** Lisez
+> [ANONYMAT.md](ANONYMAT.md) **avant** de créer les comptes de l'étape 3 : le
+> compte GitHub et le nom de domaine se choisissent différemment, et c'est
+> difficile à rattraper après coup.
+
 ---
 
 ## 2. Ce qu'il faut pour être en ligne
