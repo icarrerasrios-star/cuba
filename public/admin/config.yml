@@ -5,8 +5,7 @@
 
 backend:
   name: github
-  # À REMPLACER par votre dépôt GitHub, au format proprietaire/nom-du-depot
-  repo: VOTRE-COMPTE/news-pays
+  repo: icarrerasrios-star/cuba
   branch: main
   # Connexion par jeton personnel : aucun serveur d'authentification à installer.
   auth_methods:
